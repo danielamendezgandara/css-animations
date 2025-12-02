@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard Administrativo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar__header">
+        <span class="sidebar__logo">⚙️</span>
+        <span class="sidebar__title">Admin Panel</span>
+      </div>
+
+      <nav class="sidebar__nav">
+        <a href="#" class="sidebar__link sidebar__link--active">
+          <span class="sidebar__icon">🏠</span>
+          <span class="sidebar__text">Dashboard</span>
+        </a>
+        <a href="#" class="sidebar__link">
+          <span class="sidebar__icon">📊</span>
+          <span class="sidebar__text">Analytics</span>
+        </a>
+        <a href="#" class="sidebar__link">
+          <span class="sidebar__icon">👥</span>
+          <span class="sidebar__text">Usuarios</span>
+        </a>
+        <a href="#" class="sidebar__link">
+          <span class="sidebar__icon">⚡</span>
+          <span class="sidebar__text">Configuración</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="layout">
+
+      <!-- HEADER -->
+      <header class="topbar">
+        <button id="menuToggle" class="icon-button topbar__menu" aria-label="Abrir/cerrar menú">
+          ☰
+        </button>
+
+        <h1 class="topbar__title">Dashboard</h1>
+
+        <div class="topbar__actions">
+          <button id="themeToggle" class="icon-button" aria-label="Cambiar tema">
+            🌙
+          </button>
+
+          <div class="user-chip">
+            <div class="user-chip__avatar">D</div>
+            <div class="user-chip__info">
+              <span class="user-chip__name">Daniela</span>
+              <span class="user-chip__role">Admin</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- MAIN -->
+      <main class="main">
+        <!-- Cards de métricas -->
+        <section class="cards-grid">
+          <article class="card metric-card loading">
+            <div class="card__header">
+              <span class="card__title">Ingresos</span>
+              <span class="pill pill--success">+12%</span>
+            </div>
+            <div class="card__body">
+              <p class="metric-card__value">$ 48.3K</p>
+              <p class="metric-card__subtitle">Últimos 30 días</p>
+            </div>
+          </article>
+
+          <article class="card metric-card loading">
+            <div class="card__header">
+              <span class="card__title">Usuarios activos</span>
+              <span class="pill pill--neutral">+3%</span>
+            </div>
+            <div class="card__body">
+              <p class="metric-card__value">1,248</p>
+              <p class="metric-card__subtitle">En tiempo real</p>
+            </div>
+          </article>
+
+          <article class="card metric-card loading">
+            <div class="card__header">
+              <span class="card__title">Tickets pendientes</span>
+              <span class="pill pill--danger">+8%</span>
+            </div>
+            <div class="card__body">
+              <p class="metric-card__value">57</p>
+              <p class="metric-card__subtitle">Soporte</p>
+            </div>
+          </article>
+
+          <article class="card metric-card loading">
+            <div class="card__header">
+              <span class="card__title">Conversion rate</span>
+              <span class="pill pill--success">+0.9%</span>
+            </div>
+            <div class="card__body">
+              <p class="metric-card__value">4.2%</p>
+              <p class="metric-card__subtitle">Campaña actual</p>
+            </div>
+          </article>
+        </section>
+
+        <!-- Gráficos simulados -->
+        <section class="charts-grid">
+          <!-- Gráfico de barras -->
+          <article class="card chart-card">
+            <div class="card__header">
+              <span class="card__title">Ventas por trimestre</span>
+              <span class="card__subtitle">Gráfico de barras (CSS)</span>
+            </div>
+            <div class="card__body">
+              <div class="bar-chart">
+                <div class="bar-chart__bar" style="--value: 60%">
+                  <span class="bar-chart__label">Q1</span>
+                </div>
+                <div class="bar-chart__bar" style="--value: 80%">
+                  <span class="bar-chart__label">Q2</span>
+                </div>
+                <div class="bar-chart__bar" style="--value: 45%">
+                  <span class="bar-chart__label">Q3</span>
+                </div>
+                <div class="bar-chart__bar" style="--value: 70%">
+                  <span class="bar-chart__label">Q4</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Gráfico de línea simulado -->
+          <article class="card chart-card">
+            <div class="card__header">
+              <span class="card__title">Usuarios diarios</span>
+              <span class="card__subtitle">Gráfico de línea (CSS)</span>
+            </div>
+            <div class="card__body">
+              <div class="line-chart">
+                <div class="line-chart__points">
+                  <span class="point" style="--x: 10%; --y: 60%;"></span>
+                  <span class="point" style="--x: 30%; --y: 40%;"></span>
+                  <span class="point" style="--x: 50%; --y: 50%;"></span>
+                  <span class="point" style="--x: 70%; --y: 30%;"></span>
+                  <span class="point" style="--x: 90%; --y: 45%;"></span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+
+    </div> <!-- /layout -->
+  </div> <!-- /dashboard -->
+
+  <script src="script.js" defer></script>
+</body>
+</html>
